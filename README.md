@@ -2,7 +2,8 @@
 
 Which customers are most likely to respond to the next campaign — and how should a limited budget be targeted?
 
-**Author:** Frederico Bonatti Buiatti e Espindola (Freddy Buiatti) — Junior Data Analyst, Olimpo Tech
+**Author:** Frederico Bonatti Buiatti e Espindola (Freddy Buiatti) — Junior Data Analyst
+
 **Skills shown:** SQL (CTEs, `CASE` bands, ranking), Python (pandas, matplotlib), customer segmentation, data cleaning
 
 ## Business question
